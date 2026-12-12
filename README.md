@@ -13,11 +13,11 @@
 
 *Only about 15% of test sessions ended in a purchase, so always predicting "no purchase" would already score 85.2%. Recall on buyers is the more useful measure.*
 
-<img src="random_forest_confusion_matrix.png" width="400" alt="Random Forest confusion matrix">
+<img src="https://github.com/user-attachments/assets/106e2b88-adfd-48af-a007-bdb8793809a4" width="400" alt="Random Forest confusion matrix">
 
 ## 🔍 What mattered most
 
-<img src="feature_importance.png" width="550" alt="Top 10 important features">
+<img src="https://github.com/user-attachments/assets/223c89c0-7607-4700-ac5d-d4869c41c84e" width="550" alt="Top 10 important features">
 
 ## 💡 Insights for marketing
 
